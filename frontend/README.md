@@ -1,16 +1,56 @@
-# React + Vite
+# Admin & Employee Task Management System - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React.js frontend for managing employees and tasks through separate Admin and Employee dashboards.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This frontend is developed using React.js and connects with a Node.js + Express.js backend API.
 
-## React Compiler
+The system provides role-based access for:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Admin
+- Employee
 
-## Expanding the ESLint configuration
+Authentication and protected routes are implemented using JWT.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- React Router DOM
+- Axios
+- Bootstrap
+- Vite
+- JWT Authentication
+
+## 👨‍💼 Admin Features
+
+- Admin Login
+- Admin Dashboard
+- View Employees
+- Approve Employees
+- Reject Employees
+- Assign Tasks
+- View All Tasks
+- Manage Employee Status
+- Protected Admin Routes
+
+## 👨‍💻 Employee Features
+
+- Employee Registration
+- Employee Login
+- Employee Dashboard
+- View Assigned Tasks
+- Update Task Status
+- Protected Employee Routes
+
+## 🔐 Authentication
+
+JWT-based authentication is used to protect Admin and Employee routes.
+
+### Admin
+
+Admin authentication token is stored in:
+
+```text
+localStorage
