@@ -1,9 +1,9 @@
 const Task = require("../models/Task");
 const Employee = require("../models/Employee");
 
-// ========================================
+
 // ADMIN - Create / Assign Task
-// ========================================
+
 const createTask = async (req, res) => {
   try {
     const { title, description, assignedTo } = req.body;
@@ -64,9 +64,9 @@ const createTask = async (req, res) => {
   }
 };
 
-// ========================================
+
 // ADMIN - Get All Tasks
-// ========================================
+
 const getAllTasks = async (req, res) => {
   try {
     const tasks = await Task.find()
@@ -90,9 +90,9 @@ const getAllTasks = async (req, res) => {
   }
 };
 
-// ========================================
+
 // EMPLOYEE - Get Own Assigned Tasks
-// ========================================
+
 const getEmployeeTasks = async (req, res) => {
   try {
     // Employee can only view their own tasks
@@ -121,9 +121,9 @@ const getEmployeeTasks = async (req, res) => {
   }
 };
 
-// ========================================
+
 // EMPLOYEE - Update Own Task Status
-// ========================================
+
 const updateTaskStatus = async (req, res) => {
   try {
     const { status } = req.body;

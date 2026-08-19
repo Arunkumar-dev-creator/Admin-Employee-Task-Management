@@ -13,7 +13,7 @@ The system provides role-based access for:
 
 Authentication and protected routes are implemented using JWT.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - React.js
 - JavaScript (ES6+)
@@ -23,7 +23,7 @@ Authentication and protected routes are implemented using JWT.
 - Vite
 - JWT Authentication
 
-## 👨‍💼 Admin Features
+## Admin Features
 
 - Admin Login
 - Admin Dashboard
@@ -35,7 +35,7 @@ Authentication and protected routes are implemented using JWT.
 - Manage Employee Status
 - Protected Admin Routes
 
-## 👨‍💻 Employee Features
+## Employee Features
 
 - Employee Registration
 - Employee Login
@@ -44,7 +44,7 @@ Authentication and protected routes are implemented using JWT.
 - Update Task Status
 - Protected Employee Routes
 
-## 🔐 Authentication
+## Authentication
 
 JWT-based authentication is used to protect Admin and Employee routes.
 

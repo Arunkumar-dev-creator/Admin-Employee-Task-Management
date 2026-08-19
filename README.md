@@ -2,7 +2,7 @@
 
 A full-stack MERN application for managing employees, approving employee accounts, assigning tasks, and tracking task progress through separate Admin and Employee dashboards.
 
-## 🚀 Project Overview
+## Project Overview
 
 The **Admin & Employee Task Management System** is a role-based task management application built using the MERN stack.
 
@@ -15,9 +15,9 @@ Admins can manage employees and assign tasks, while approved employees can view 
 
 ---
 
-## ✨ Features
+## Features
 
-### 👨‍💼 Admin Features
+### Admin Features
 
 - Admin Login
 - Admin Dashboard
@@ -29,7 +29,7 @@ Admins can manage employees and assign tasks, while approved employees can view 
 - View All Tasks
 - Track Task Status
 
-### 👨‍💻 Employee Features
+### Employee Features
 
 - Employee Registration
 - Employee Login
@@ -51,7 +51,7 @@ Admins can manage employees and assign tasks, while approved employees can view 
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Frontend
 
@@ -81,7 +81,7 @@ Admins can manage employees and assign tasks, while approved employees can view 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Admin-Employee-Task-Management/

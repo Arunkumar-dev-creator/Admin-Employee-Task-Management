@@ -15,9 +15,9 @@ const {
 
 const router = express.Router();
 
-// ========================================
+
 // ADMIN - Create / Assign Task
-// ========================================
+
 router.post(
   "/",
   authenticateToken,
@@ -25,9 +25,9 @@ router.post(
   createTask
 );
 
-// ========================================
+
 // ADMIN - Get All Tasks
-// ========================================
+
 router.get(
   "/",
   authenticateToken,
@@ -35,9 +35,9 @@ router.get(
   getAllTasks
 );
 
-// ========================================
+
 // EMPLOYEE - Get Own Assigned Tasks
-// ========================================
+
 router.get(
   "/employee/:employeeId",
   authenticateToken,
@@ -45,9 +45,9 @@ router.get(
   getEmployeeTasks
 );
 
-// ========================================
+
 // EMPLOYEE - Update Own Task Status
-// ========================================
+
 router.patch(
   "/:id/status",
   authenticateToken,

@@ -2,9 +2,9 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const Employee = require("../models/Employee");
 
-// ===============================
+
 // Admin Login
-// ===============================
+
 const adminLogin = async (req, res) => {
   try {
     const { email, password } = req.body;
@@ -52,9 +52,9 @@ const adminLogin = async (req, res) => {
   }
 };
 
-// ===============================
+
 // Employee Login
-// ===============================
+
 const employeeLogin = async (req, res) => {
   try {
     const { email, password } = req.body;
